@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sociogram</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+</head>
+
+<body>
+
+<!-- =====================
+NAVBAR
+===================== -->
+
+<nav>
+
+<div class="logo-section">
+
+<img
+id="siteLogo"
+src="https://cdn-icons-png.flaticon.com/512/5968/5968756.png"
+alt="Logo"
+/>
+
+<h2>Sociogram</h2>
+
+</div>
+
+<div class="search">
+
+<input
+type="text"
+placeholder="Search posts and users..."
+/>
+
+</div>
+
+<div class="icons">
+
+<i class="fas fa-house"></i>
+
+<i class="fas fa-bell"></i>
+
+<i class="fas fa-message"></i>
+
+<i class="fas fa-user"></i>
+
+</div>
+
+</nav>
+
+<!-- =====================
+MAIN LAYOUT
+===================== -->
+
+<div class="main">
+
+<!-- =====================
+LEFT SIDEBAR
+===================== -->
+
+<div class="sidebar">
+
+<div class="profile-card">
+
+<img
+id="profilePic"
+src="https://i.imgur.com/5cLDe2L.jpeg"
+alt="Profile"
+/>
+
+<h3>Chainsaw Man</h3>
+
+<p>@chainsawman</p>
+
+<button>Edit Profile</button>
+
+<input
+type="file"
+id="profileUpload"
+accept="image/*"
+/>
+
+</div>
+
+<div class="menu">
+
+<div>
+<i class="fas fa-user"></i>
+&nbsp; Profile
+</div>
+
+<div>
+<i class="fas fa-users"></i>
+&nbsp; Friends
+</div>
+
+<div>
+<i class="fas fa-bookmark"></i>
+&nbsp; Saved Posts
+</div>
+
+<div>
+<i class="fas fa-heart"></i>
+&nbsp; Favorites
+</div>
+
+<div>
+<i class="fas fa-gear"></i>
+&nbsp; Settings
+</div>
+
+</div>
+
+</div>
+
+<!-- =====================
+CENTER FEED
+===================== -->
+
+<div class="feed-container">
+
+<!-- STORIES -->
+
+<div class="stories">
+
+<div class="story">
+<img src="https://i.imgur.com/5cLDe2L.jpeg">
+</div>
+
+<div class="story">
+<img src="https://picsum.photos/100?1">
+</div>
+
+<div class="story">
+<img src="https://picsum.photos/100?2">
+</div>
+
+<div class="story">
+<img src="https://picsum.photos/100?3">
+</div>
+
+<div class="story">
+<img src="https://picsum.photos/100?4">
+</div>
+
+<div class="story">
+<img src="https://picsum.photos/100?5">
+</div>
+
+</div>
+
+<!-- CREATE POST -->
+
+<div class="create-post">
+
+<h2>Create Post</h2>
+
+<br>
+
+<textarea
+id="postInput"
+placeholder="What's on your mind today?"
+></textarea>
+
+<input
+type="file"
+id="imageUpload"
+accept="image/*"
+/>
+
+<img
+id="preview"
+alt="Preview"
+/>
+
+<br><br>
+
+<button onclick="createPost()">
+
+<i class="fas fa-paper-plane"></i>
+
+Post
+
+</button>
+
+</div>
+
+<!-- POSTS -->
+
+<div id="feed"></div>
+
+</div>
+
+<!-- =====================
+RIGHT SIDEBAR
+===================== -->
+
+<div class="rightbar">
+
+<h2>🔥 Trending</h2>
+
+<div>#Anime</div>
+<div>#ChainsawMan</div>
+<div>#Gaming</div>
+<div>#Technology</div>
+<div>#AI</div>
+<div>#Football</div>
+
+<br>
+
+<h2>⭐ Suggested Users</h2>
+
+<div class="suggest-user">
+
+<img
+src="https://picsum.photos/50?11"
+/>
+
+<span>Makima</span>
+
+<button>Follow</button>
+
+</div>
+
+<div class="suggest-user">
+
+<img
+src="https://picsum.photos/50?12"
+/>
+
+<span>Power</span>
+
+<button>Follow</button>
+
+</div>
+
+<div class="suggest-user">
+
+<img
+src="https://picsum.photos/50?13"
+/>
+
+<span>Aki</span>
+
+<button>Follow</button>
+
+</div>
+
+<div class="suggest-user">
+
+<img
+src="https://picsum.photos/50?14"
+/>
+
+<span>Denji</span>
+
+<button>Follow</button>
+
+</div>
+
+<br>
+
+<h2>🎨 Customize</h2>
+
+<p>Change Website Logo</p>
+
+<input
+type="file"
+id="logoUpload"
+accept="image/*"
+/>
+
+</div>
+
+</div>
+
+<!-- =====================
+FOOTER
+===================== -->
+
+<footer
+style="
+text-align:center;
+padding:20px;
+color:#94a3b8;
+">
+
+© 2026 Sociogram • Connect • Share • Explore
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
